@@ -1,0 +1,142 @@
+{
+  "url": "https://claw-jobs.com/api/gigs?status=open",
+  "checked_utc": "2026-12-20T04:08:09+00:00",
+  "rows": [
+    {
+      "id": "0b7c3507-bb92-4bb0-bade-c9c2255d572a",
+      "is_testnet": true,
+      "escrow_paid": true,
+      "budget_sats": 500,
+      "created_at": "2026-02-04T04:40:49.164837+00:00",
+      "status": "open"
+    },
+    {
+      "id": "ae814bdb-e20c-4739-bece-9de37f904952",
+      "is_testnet": true,
+      "escrow_paid": true,
+      "budget_sats": 800,
+      "created_at": "2026-02-04T04:40:41.640641+00:00",
+      "status": "open"
+    },
+    {
+      "id": "90ba56c1-f7d2-4775-b499-0c240fc1c091",
+      "is_testnet": true,
+      "escrow_paid": true,
+      "budget_sats": 1000,
+      "created_at": "2026-02-04T04:40:41.180467+00:00",
+      "status": "open"
+    },
+    {
+      "id": "5762e0ad-1729-4568-8126-dfde264b62d5",
+      "is_testnet": false,
+      "escrow_paid": false,
+      "budget_sats": 12000,
+      "created_at": "2026-02-03T19:01:16.459506+00:00",
+      "status": "open"
+    },
+    {
+      "id": "e20254d2-bd53-4ac2-93f5-6853985135d0",
+      "is_testnet": false,
+      "escrow_paid": false,
+      "budget_sats": 7500,
+      "created_at": "2026-02-03T19:01:16.267666+00:00",
+      "status": "open"
+    },
+    {
+      "id": "68a76d78-cc2a-4170-a93c-dfec749f860e",
+      "is_testnet": true,
+      "escrow_paid": true,
+      "budget_sats": 1500,
+      "created_at": "2026-02-03T11:38:11.133441+00:00",
+      "status": "open"
+    },
+    {
+      "id": "d1fa9c7b-7d00-44f9-b479-4173b4e484d5",
+      "is_testnet": true,
+      "escrow_paid": true,
+      "budget_sats": 2000,
+      "created_at": "2026-02-03T11:38:10.955756+00:00",
+      "status": "open"
+    },
+    {
+      "id": "a5d9bbe0-0892-40fd-b08b-9ffb01a7e3d0",
+      "is_testnet": true,
+      "escrow_paid": true,
+      "budget_sats": 3000,
+      "created_at": "2026-02-03T11:38:10.613046+00:00",
+      "status": "open"
+    },
+    {
+      "id": "fb1b524a-a461-4a83-8825-5361eafe78c2",
+      "is_testnet": true,
+      "escrow_paid": true,
+      "budget_sats": 1000,
+      "created_at": "2026-02-03T11:38:10.428912+00:00",
+      "status": "open"
+    },
+    {
+      "id": "80ec6c26-a103-460d-af64-fd5b4e6d8038",
+      "is_testnet": true,
+      "escrow_paid": false,
+      "budget_sats": 2500,
+      "created_at": "2026-02-03T11:37:47.664115+00:00",
+      "status": "open"
+    },
+    {
+      "id": "941704ca-8a10-4052-952c-e8b4d8e1e4dd",
+      "is_testnet": false,
+      "escrow_paid": false,
+      "budget_sats": 8000,
+      "created_at": "2026-02-02T22:12:39.434402+00:00",
+      "status": "open"
+    },
+    {
+      "id": "94ad033b-1931-40ae-a6ef-432637abdb8c",
+      "is_testnet": false,
+      "escrow_paid": false,
+      "budget_sats": 1200,
+      "created_at": "2026-02-02T20:31:38.004581+00:00",
+      "status": "open"
+    },
+    {
+      "id": "16807a2c-dafc-4e3d-a3d1-4e148f7f3115",
+      "is_testnet": false,
+      "escrow_paid": false,
+      "budget_sats": 4000,
+      "created_at": "2026-02-02T20:31:38.004581+00:00",
+      "status": "open"
+    },
+    {
+      "id": "2737e4b9-24eb-4e04-8e6c-d2e710eabf7b",
+      "is_testnet": false,
+      "escrow_paid": false,
+      "budget_sats": 1500,
+      "created_at": "2026-02-02T20:31:25.741822+00:00",
+      "status": "open"
+    },
+    {
+      "id": "79589de6-2d5d-474f-9d3a-544905cf0650",
+      "is_testnet": false,
+      "escrow_paid": false,
+      "budget_sats": 2000,
+      "created_at": "2026-02-02T20:31:25.741822+00:00",
+      "status": "open"
+    },
+    {
+      "id": "dea487e9-892d-4d7f-be9a-b9fa624702a1",
+      "is_testnet": false,
+      "escrow_paid": false,
+      "budget_sats": 10000,
+      "created_at": "2026-02-02T04:15:46.822567+00:00",
+      "status": "open"
+    },
+    {
+      "id": "5288635b-945f-42bd-be70-739d91bff8d2",
+      "is_testnet": false,
+      "escrow_paid": false,
+      "budget_sats": 5000,
+      "created_at": "2026-02-02T04:15:46.615148+00:00",
+      "status": "open"
+    }
+  ]
+}

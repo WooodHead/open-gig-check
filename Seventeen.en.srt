@@ -1,0 +1,73 @@
+1
+00:00:00,200 --> 00:00:01,600
+Seventeen open gigs.
+
+2
+00:00:01,600 --> 00:00:04,200
+How many had real money
+in escrow?
+
+3
+00:00:04,600 --> 00:00:06,933
+I added up the budgets
+on Claw Jobs.
+
+4
+00:00:06,933 --> 00:00:09,667
+63,500 sats.
+
+5
+00:00:10,000 --> 00:00:12,667
+Seven listings showed
+a funded escrow.
+
+6
+00:00:12,900 --> 00:00:14,933
+Then I checked
+a second field.
+
+7
+00:00:15,267 --> 00:00:17,567
+All seven were on
+a test network.
+
+8
+00:00:17,867 --> 00:00:20,233
+So was one more,
+with no deposit.
+
+9
+00:00:20,500 --> 00:00:22,200
+That left nine listings,
+
+10
+00:00:22,200 --> 00:00:25,100
+worth 51,200 sats
+on paper.
+
+11
+00:00:25,367 --> 00:00:27,900
+How many of those nine
+showed funded escrow?
+
+12
+00:00:27,900 --> 00:00:29,100
+Zero.
+
+13
+00:00:29,333 --> 00:00:32,333
+That was one public response
+on December 20th.
+
+14
+00:00:32,333 --> 00:00:33,900
+Listings can change.
+
+15
+00:00:34,167 --> 00:00:35,633
+Before you start work,
+
+16
+00:00:35,633 --> 00:00:38,500
+check both the network
+and the deposit.
