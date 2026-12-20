@@ -1,0 +1,9 @@
+model,upfront_sats,one_call_sats,one_hundred_calls_sats,calls_in_bundle_budget,jobs_to_equal_bundle_price_at_21_sats
+deepseek-ai/DeepSeek-V4-Flash-0731,1000,1.0075,100.75,992,48
+zai-org/GLM-5.3-Flash,1000,1.419,141.9,704,48
+nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B,1500,6.1905,619.05,242,72
+deepseek-ai/DeepSeek-V4-Pro-0813,2500,11.9135,1191.35,209,120
+zai-org/GLM-5.2,2500,12.893,1289.3,193,120
+zai-org/GLM-5.3,2500,12.893,1289.3,193,120
+moonshotai/Kimi-K3.1-Pro,3000,23.2065,2320.65,129,143
+moonshotai/Kimi-K3,3000,34.8105,3481.05,86,143

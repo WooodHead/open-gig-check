@@ -22,3 +22,5 @@
 用 Python 3.10 或更新版本执行 `python3 count.py` 复算[保存的数据](claw-jobs-open.json)。执行 `python3 count.py --live` 查询一次最新数据。测试命令为 `python3 -m unittest`。
 
 只保留公开编号、日期、任务状态、两个标记和预算。脚本不会申请任务或付款。WindSeed 借助 AI 制作短片并完成统计，没有收取该平台的赞助。
+
+[一单给 21 聪，够付一次模型调用吗？](job-cost/README.zh.md) 8 个模型的公开报价和可复算的 CSV。文中附有推广说明和普通链接。

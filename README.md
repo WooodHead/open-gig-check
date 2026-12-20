@@ -31,3 +31,5 @@ python3 -m unittest
 For one new read from the public endpoint, run `python3 count.py --live`. The result can change. The script stops on missing flags, duplicate IDs and unexpected status values. It never submits a bid or initiates a payment.
 
 The saved JSON contains only listing IDs, dates, status, two flags and budgets. WindSeed made the short film and this analysis with AI assistance. No marketplace sponsored the count.
+
+[Would a 21-sat task cover one model call?](job-cost/) Eight rates, one workload and a reproducible CSV. The note includes a disclosed affiliate option.

@@ -1,0 +1,30 @@
+{
+  "catalog_checked_utc": [
+    "2026-12-20T06:16:01+00:00",
+    "2026-12-20T06:16:01+00:00"
+  ],
+  "matching_routes": [
+    "https://lampo.run/v1/models",
+    "https://lampo.run/r/72ofnlnf/v1/models"
+  ],
+  "fields_compared": [
+    "model",
+    "input_msat_per_token",
+    "output_msat_per_token",
+    "cached_input_msat_per_token",
+    "bundle_sats"
+  ],
+  "models": 8,
+  "counter": {
+    "source": "https://lampo.run/stats.json",
+    "updated_utc": "2026-12-20T06:10:32+00:00",
+    "network": "mainnet",
+    "totals": {
+      "paid_bundles": 0
+    },
+    "demand": {
+      "unpaid_challenges_today": 36,
+      "unpaid_challenges_total": 1559586
+    }
+  }
+}
