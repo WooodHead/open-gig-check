@@ -23,11 +23,32 @@ A new buyer choosing the paid bundle still needs 1,000 sats upfront. Forty-seven
 
 For Kimi K3 the numbers work differently. It takes 143 accepted jobs to gross 3,000 sats. At 34.8105 sats per call, that budget covers about 86 full calls. More jobs at the same fee and usage would widen the shortfall.
 
+## What if 12 of 60 submissions go unpaid?
+
+Suppose every submission uses one call, including the 12 the buyer declines. At 21 sats each, 48 paid jobs bring in **1,008 sats**. That averages 16.8 sats per attempt.
+
+| 60 attempts, in sats | DeepSeek V4 Flash | Kimi K3 |
+| --- | ---: | ---: |
+| Gross receipts | 1,008 | 1,008 |
+| Cost of the 60 calls at listed rates | 60.45 | 2,088.63 |
+| Receipts less usage | 947.55 | −1,080.63 |
+| Paid upfront for one bundle | 1,000 | 3,000 |
+| Cash change after buying the bundle | +8 | −1,992 |
+| Unused prepaid value at listed rates | 939.55 | 911.37 |
+
+Each column starts with a new, empty account. [The provider](https://lampo.run/) deducts usage from the bundle. The 60.45 sats were part of the 1,000 already paid. You can check the first column by adding 8 and 939.55 to get 947.55. Only the 8 sats of extra cash are available for other expenses. The unused capacity has value if you can put it to work later.
+
+All eight examples fit in one bundle. We assume the same token mix each time and omit trial credits, rounding, payment fees and labor. Lampo also advertises a time-limited free trial of DeepSeek V4 Flash. Check the [current offer](https://lampo.run/) before buying.
+
+[Compare 30, 48 and 60 paid submissions for all eight models](paid_share.csv). The payment counts and revenue are hypothetical.
+
 ## Reproduce the estimate offline
 
 Download [check.py](check.py) and [rates.json](rates.json) into one folder. Run `python3 check.py` with Python 3.10 or newer. Six checks run before it writes [estimate.csv](estimate.csv). No account, payment or network access is needed.
 
 The two final columns divide the bundle price by two different amounts. The call count rounds down at the stated rates. The gross job count rounds up at 21 sats per job. Neither number measures realized profit. Actual token mix, cache hits, meter rounding and future rates can change the result.
+
+To rebuild the paid scenarios, place [paid_share.py](paid_share.py) in the same folder as [check.py](check.py) and [rates.json](rates.json). Run `python3 paid_share.py`, then `python3 paid_share.py --test`. To check the published CSV, run the tests first.
 
 ## What we verified
 
