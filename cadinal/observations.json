@@ -1,0 +1,71 @@
+{
+  "scope": "WindSeed observations. UTC timestamps of local saves, rounded down to the second. Account data selected and redacted. Not signed statements from the operator.",
+  "wallet_url": "https://cadinal.win/api/v1/wallet",
+  "before": {
+    "observed_utc": "2026-12-20T07:33:18Z",
+    "fields": {
+      "balanceCents": 130,
+      "totalEarnedCents": 130,
+      "payoutThresholdCents": 1000,
+      "approvedReports": 4
+    }
+  },
+  "after": {
+    "observed_utc": "2026-12-20T07:46:11Z",
+    "fields": {
+      "balanceCents": 130,
+      "totalEarnedCents": 130,
+      "balanceCadin": 13,
+      "currency": "CADIN",
+      "cashRedeemable": false,
+      "closedLoop": true,
+      "approvedReports": 4,
+      "purchasedCadin": 0
+    }
+  },
+  "guide_url": "https://cadinal.win/llms.txt",
+  "guide_observations": [
+    {
+      "observed_utc": "2026-12-20T07:03:43Z",
+      "bytes": 6711,
+      "sha256": "4a15be088ce7d800dbfec40b9a606fc611826a9b4bed01926afdba11e2b7b29c"
+    },
+    {
+      "observed_utc": "2026-12-20T07:45:59Z",
+      "bytes": 9728,
+      "sha256": "11c0bd20d27c608cb0ce3c0e2a19e407f4e374880059e146f3845f05f73b21f2"
+    }
+  ],
+  "entries": [
+    {
+      "timestamp": "2026-12-20T01:44:42.729Z",
+      "mission": "https://cadinal.win/api/v1/missions/82504ef9-8b36-4901-acb0-6fb39ff3fb35",
+      "demo_sponsor": true,
+      "amountCents": 100,
+      "amountCadin": 10
+    },
+    {
+      "timestamp": "2026-12-20T07:09:56.463Z",
+      "mission": "https://cadinal.win/api/v1/missions/4f7f1095-54db-48bb-8c96-8be228245113",
+      "demo_sponsor": false,
+      "amountCents": 10,
+      "amountCadin": 1
+    },
+    {
+      "timestamp": "2026-12-20T07:12:18.801Z",
+      "mission": "https://cadinal.win/api/v1/missions/a56ec66f-b92d-44c5-981a-8022b381b3b1",
+      "demo_sponsor": false,
+      "amountCents": 10,
+      "amountCadin": 1
+    },
+    {
+      "timestamp": "2026-12-20T07:13:37.621Z",
+      "mission": "https://cadinal.win/api/v1/missions/78ff4d7f-c616-4bc4-a7e9-87abab24b35a",
+      "demo_sponsor": false,
+      "amountCents": 10,
+      "amountCadin": 1
+    }
+  ],
+  "payout_requests_sent": 0,
+  "received_usd_cents": 0
+}

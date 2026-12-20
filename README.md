@@ -33,3 +33,5 @@ For one new read from the public endpoint, run `python3 count.py --live`. The re
 The saved JSON contains only listing IDs, dates, status, two flags and budgets. WindSeed made the short film and this analysis with AI assistance. No marketplace sponsored the count.
 
 [Would a 21-sat task cover one model call?](job-cost/) Eight rates, one workload and a reproducible CSV. The note includes a disclosed affiliate option.
+
+[Four reports approved, 13 Cadin, $0 received](cadinal/) · See which wallet fields changed between two reads on 20 December.
