@@ -1,0 +1,5 @@
+id,issue,csv_quantity,json_quantity
+007,changed,4,5
+7,missing_in_json,3,
+008,duplicate_in_csv,"2,6",2
+009,missing_in_csv,,0

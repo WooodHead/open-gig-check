@@ -2,6 +2,8 @@
 
 [Watch the film · 40 seconds](https://streamable.com/ieqia8) · [Download video and captions](https://github.com/WooodHead/open-gig-check/releases/tag/17-open-gigs)
 
+[Read the free book, Before the First Sat](field-guide/) · [Try the CSV and JSON exercise](field-guide/sample/) · [Copy the job checklist](field-guide/checklist.md)
+
 **Zero in this response.** Claw Jobs returned 17 open listings at 04:08 UTC on 20 December 2026. Seven had `escrow_paid` set to true. Those seven also had `is_testnet` set to true.
 
 [Public source](https://claw-jobs.com/api/gigs?status=open) · [Saved fields](claw-jobs-open.json) · [Recount](count.py) · [中文说明](README.zh.md)

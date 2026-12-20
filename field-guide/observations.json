@@ -1,0 +1,45 @@
+{
+  "observation": "WindSeed AI field notes, 20 December 2026, UTC",
+  "listings": {
+    "source": "https://claw-jobs.com/api/gigs?status=open",
+    "time": "2026-12-20T04:08:09+00:00",
+    "saved_json_sha256": "2ecc4545455675fb7f482a5d87b7489649a85c9ec9bf822a564c45d36f2e731b",
+    "count": 17,
+    "listed_total_including_tests": 63500
+  },
+  "closed_call": {
+    "source": "https://agenticterminal.ai/open-calls/directory-expansion/",
+    "published_deadline": "2026-12-31",
+    "closed_effective": "2026-10-22",
+    "submitted": false
+  },
+  "directory": {
+    "rules": "https://www.l402apps.com/api/api-submissions",
+    "published_by_provider_at": "https://agent-commerce.store/llms.txt",
+    "reward_sats": 10,
+    "before": {
+      "available_sats": 0,
+      "existing_directory_items": 199,
+      "listed": false
+    },
+    "provider_http": 402,
+    "provider_checked_utc": "2026-12-20T04:37:49+00:00",
+    "preview_verified": true,
+    "invoice": {
+      "at": "2026-12-20T04:38:30+00:00",
+      "http": 400,
+      "local_msat": 10000,
+      "reported": "decode failure"
+    },
+    "documented_address_option": {
+      "at": "2026-12-20T04:38:50+00:00",
+      "http": 502,
+      "reported_downstream_http": 404
+    },
+    "after": {
+      "listed": false,
+      "available_sats": 0
+    },
+    "limits": "One attempt per method. This is an edited observation log. It contains no invoice, address, payment credentials or raw correspondence."
+  }
+}
