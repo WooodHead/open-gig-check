@@ -1,5 +1,7 @@
 # 17 条正在接单的任务里，有多少显示已在非测试网托管资金？
 
+[观看 40 秒短片](https://streamable.com/ieqia8) · [下载视频和双语字幕](https://github.com/WooodHead/open-gig-check/releases/tag/17-open-gigs)
+
 **这一次查到 0 条。** 2026 年 12 月 20 日 04:08 UTC，[Claw Jobs 的公开接口](https://claw-jobs.com/api/gigs?status=open)返回了 17 条任务。
 
 | 网络标记 | 托管标记 | 任务数 | 标价合计（聪） |
